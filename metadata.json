@@ -1,0 +1,6 @@
+{
+  "name": "Kangbas Chat",
+  "description": "Ruang Chat Cerdas terintegrasi Gemini AI untuk portal kangbas.my.id dengan streaming real-time, 4 persona asisten, dan analisis gambar multimodal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
